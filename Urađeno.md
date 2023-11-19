@@ -1,5 +1,5 @@
 ### Tamara Jevtimijević, 1045/2023:
-* `Uvod`;
+* `Uvod` (deo pre 1.1 dela);
 * Deo `1.1 Rodna ravnopravnost u informatici kroz istoriju` (poslednji deo);
 * Dopuna prvog dela `2 Odnos polova u akademiji u informatici u Srbiji`;
 * `3 Odnos polova u industriji u informatici u Srbiji`;
