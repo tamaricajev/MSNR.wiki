@@ -9,8 +9,8 @@
 <br />
 
 ### Anđela Đurović, 1024/2023:
-* `Однос полова на Математичком факултету у информатици у Србији`;
-* `Заједнице које се баве промовисањем родне равноправности у Србији`;
+* `Odnos polova na Matematičkom fakultetu u informatici u Srbiji`;
+* `Zajednice koje se bave promovisanjem rodne ravnopravnosti u Srbiji`;
 
 
 <br />
