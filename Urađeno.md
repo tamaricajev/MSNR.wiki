@@ -13,9 +13,9 @@
 <br />
 
 ### Katarina Milošević, 1019/2023:
-* `1.1 Rodna ravnopravnost u informatici kroz istoriju` (pocetni deo)
-* `1.2 Rodna ravnopravnost u Srbiji`
-* `2 Odnos polova u akademiji u informatici u Srbiji`
-* `7 Inicijative koje se bave rodnom ravnopravnoscu u Srbiji`
-* `7.1 Eugain inicijativa`
-* `8 Prednosti rodnog diverziteta`
+* `1.1 Rodna ravnopravnost u informatici kroz istoriju` (pocetni deo);
+* `1.2 Rodna ravnopravnost u Srbiji`;
+* `2 Odnos polova u akademiji u informatici u Srbiji`;
+* `7 Inicijative koje se bave rodnom ravnopravnoscu u Srbiji`;
+* `7.1 Eugain inicijativa`;
+* `8 Prednosti rodnog diverziteta`.
