@@ -18,3 +18,4 @@
 * Odnos polova u akademiji u informatici u Srbiji 
 * Inicijative koje se bave rodnom ravnopravnoscu u Srbiji
 * Eugain inicijativa
+* Prednosti rodnog diverziteta
